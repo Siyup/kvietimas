@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-2027-06-20-Neringa-Pijus@invitation
+DTSTAMP:20261129T164458Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Neringos ir Pijaus vestuvės
+LOCATION:Villa Pjievė\, Vasaros g. 3\, Verbiškės k.\, Vilniaus r.
+DESCRIPTION:Labai norime\, kad šią ypatingą dieną būtumėte kartu su mumis! Pasižymėkite datą kalendoriuje – išsamesnę informaciją apie dienos programą atsiųsime vėliau.\n\nCeremonijos laikas bus patikslintas.\n\nDaugiau informacijos: https://siyup.github.io/kvietimas/
+URL:https://siyup.github.io/kvietimas/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Neringos ir Pijaus vestuvės
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
