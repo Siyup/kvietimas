@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-2027-06-20-Neringa-Pijus@invitation
+DTSTAMP:20261212T090431Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Neringa & Pijus wedding
+LOCATION:Villa Pjievė\, Vasaros g. 3\, Verbiškės k.\, Vilniaus r.
+DESCRIPTION:We'd love for you to celebrate this special day with us! Please mark the date in your calendar – more details about the day's programme will follow.\n\nCeremony time to be confirmed.\n\nMore info: https://mestuokiames2027.lt/
+URL:https://mestuokiames2027.lt/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Neringa & Pijus wedding
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
